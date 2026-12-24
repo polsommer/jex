@@ -36,6 +36,8 @@ class RouteServiceProvider extends ServiceProvider
 
         $this->routes(function () {
             Route::middleware('web')->group(function () {
+                Route::get('/', [\Everest\Http\Controllers\Base\IndexController::class, 'index'])->name('index');
+
                 Route::middleware(['auth.session', RequireTwoFactorAuthentication::class])
                     ->group(base_path('routes/base.php'));
 

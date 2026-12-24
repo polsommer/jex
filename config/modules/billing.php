@@ -17,8 +17,8 @@ return [
      * Set a currency code and symbol to use for billing.
      */
     'currency' => [
-        'symbol' => '$',
-        'code' => 'usd',
+        'symbol' => env('BILLING_CURRENCY_SYMBOL', '$'),
+        'code' => env('BILLING_CURRENCY_CODE', 'usd'),
     ],
 
     /*
